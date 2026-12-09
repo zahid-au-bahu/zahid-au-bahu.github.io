@@ -1,62 +1,65 @@
-# Hi, I'm [Your Name] 👋
+# Zahid Farooq Khan — Personal Website
 
-### Welcome to My GitHub Profile!
+A responsive personal profile website built with plain HTML, CSS, and JavaScript. It is ready to publish with GitHub Pages and does not require a build step or framework.
 
-I'm passionate about technology, innovation, and continuous learning. I enjoy exploring new ideas, developing projects, and using technology to solve real-world problems.
+## Files
 
----
+- `index.html` — page structure and content
+- `styles.css` — layout, responsive styling, light/dark themes, and animations
+- `script.js` — interactions and editable profile data
+- `assets/learning-tech.svg` — original abstract learning/technology illustration
+- `assets/favicon.svg` — site icon
 
-## 🚀 About Me
+## Personalize the website
 
-- 👨‍💻 I'm interested in technology and digital innovation.
-- 🧠 Exploring Artificial Intelligence and emerging technologies.
-- 📚 Always learning and developing new skills.
-- 🔍 Interested in research, problem-solving, and creative ideas.
-- 🌍 Open to collaboration and knowledge sharing.
+Open `script.js` and edit the `PROFILE` object near the top. You can add:
 
-## 🛠️ Skills & Technologies
+- `email`: your public contact email
+- `socialLinks`: public LinkedIn, GitHub, or other profile links
+- `skills`: objects with `name`, `detail`, and optional `icon`
+- `projects`: objects with `title`, `description`, optional `url`, and optional `icon`
 
-Add the technologies and tools you work with:
+Example:
 
-- **Programming:** [Python, JavaScript, C++, etc.]
-- **Web Development:** [HTML, CSS, React, etc.]
-- **Tools:** [Git, GitHub, VS Code, etc.]
-- **Other Interests:** [Artificial Intelligence, Data Science, Research, etc.]
+```js
+skills: [
+  { name: "Project Coordination", detail: "Planning and coordinating activities", icon: "✦" }
+],
+projects: [
+  { title: "Sample Project", description: "A short explanation of the work.", url: "https://example.com", icon: "◇" }
+],
+```
 
-## 📂 Featured Projects
+Also edit the About and Experience text in `index.html` to add your actual designation, department, duties, dates, education, and other professional information. Only publish information you are comfortable sharing publicly.
 
-Here are some of my projects:
+## Preview locally
 
-| Project | Description |
-|---|---|
-| [Project Name 1](PROJECT_LINK) | Brief description of your project. |
-| [Project Name 2](PROJECT_LINK) | Brief description of your project. |
-| [Project Name 3](PROJECT_LINK) | Brief description of your project. |
+Open `index.html` in a browser. For a local web server, run this command from the project folder:
 
-## 📖 Currently Learning
+```bash
+python -m http.server 8000
+```
 
-- Artificial Intelligence
-- [Your Learning Topic]
-- [Another Technology or Skill]
+Then visit `http://localhost:8000`.
 
-## 📊 GitHub Statistics
+## Publish with GitHub Pages
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+1. Create a public repository named `YOUR-USERNAME.github.io`.
+2. Upload the contents of this folder to the repository root (not the outer folder itself).
+3. In the repository, open **Settings → Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**.
+5. Select branch `main` and folder `/ (root)`, then save.
+6. Your site will be available at `https://YOUR-USERNAME.github.io` after GitHub Pages finishes publishing.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
+## Included interactions
 
-## 🤝 Let's Connect
+- Responsive mobile navigation
+- Dark/light theme toggle (remembers the selected theme)
+- Scroll progress indicator
+- Scroll reveal animations
+- Active navigation highlighting
+- Back-to-top control
+- Native share sheet where supported, with clipboard fallback
+- Reduced-motion and print styles
 
-I'm always interested in connecting with people, sharing knowledge, and exploring new opportunities.
-
-- **LinkedIn:** [Your LinkedIn Profile](LINKEDIN_URL)
-- **Email:** [Your Email](mailto:YOUR_EMAIL)
-- **Portfolio:** [Your Website](WEBSITE_URL)
-
----
-
-### 💡 My Philosophy
-
-*"Learning never stops, and every new idea is an opportunity to grow."*
-
-⭐ Thanks for visiting my GitHub profile!
+No external JavaScript libraries are required. Google Fonts are loaded over the internet; system font fallbacks are included.
